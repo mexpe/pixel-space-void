@@ -46,5 +46,12 @@ Aggiornare questo file in ogni release che introduce, modifica o risolve una lim
 | C04 | 0.5.1 | Nessuna massa, atmosfera, composizione quantitativa, risorse o unità fisiche validate. | Modello fisico/chimico coerente prima delle meccaniche che ne dipendono. |
 | C05 | 0.5.1 | Nessuna persistenza delle modifiche, separazione stato immutabile/mutabile, simulazione autoritativa o sincronizzazione multiplayer. | Progettare contratti prima di introdurre stato giocatore; non implementare multiplayer ora. |
 
+## Aggiunte v0.6 — geografia
+| ID | Priorità | Limite attivo | Criterio di chiusura |
+|---|---|---|---|
+| A13 | A | Campi regionali sintetici indipendenti, non calibrati fisicamente; densità e indice stellare non modificano ancora popolazione o generazione. A08 resta aperta per composizione e rarità effettive. | Collegare i campi ai generatori con test statistici e compatibilità seed/ID. |
+| B13 | B | Mappa tematica raster 128² generata sincronicamente per campo, cache singola, maschera circolare anche per forme non circolari; legenda minimale. | Profilare su mobile, migliorare maschera, risoluzione e legenda. |
+| A14 | A | Proprietà regionali aggiunte nell'ispettore, non ancora nel contratto comune objectRecord. | Integrare schema e API indipendente dalla UI. |
+
 ## Confini del registro
 Non sono difetti: assenza di navicella, radar, mining, automazione e multiplayer giocabile; sono funzionalità di roadmap. Non riaprire problemi già risolti di pinch zoom, navicella centrale, galassia infinita, schermata vuota o stacco atlas originario senza nuova evidenza. Le voci sopra distinguono rischi residui da tali problemi storici.
